@@ -107,7 +107,7 @@ Não precisa de comando especial nem de formato perfeito: o agente conduz a conv
 
 ## 🧩 As skills do agente
 
-Uma **skill** é uma habilidade do agente, descrita em um guia passo a passo. O DIO Agent vem com três:
+Uma **skill** é uma habilidade do agente, descrita em um guia passo a passo. O DIO Agent vem com quatro:
 
 | Skill | Para que serve |
 |-------|----------------|
